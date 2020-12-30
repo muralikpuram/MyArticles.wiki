@@ -1,2 +1,2 @@
 Welcome to the MyArticles wiki!
-3
+6
